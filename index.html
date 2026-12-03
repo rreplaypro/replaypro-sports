@@ -132,7 +132,7 @@ section{padding-block:90px}
 .final .w{padding-block:70px}
 .final .txt p{color:#ffe3e3}
 .final .txt{max-width:560px}
-@media(max-width:860px){.final .w{grid-template-columns:1fr}.final .cam{max-width:300px}}
+@media(max-width:860px){.final .w{grid-template-columns:1fr}.final .cam{max-width:300px;width:100%;margin-inline:auto}}
 footer{background:#0b0b0b;color:#9a9a9a;font-size:.9rem}
 footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-block:30px}
 footer a{color:#fff}
@@ -362,6 +362,16 @@ section{padding-block:56px}
 .parcela{display:flex;flex-direction:column;gap:2px;margin-top:6px;border-left:4px solid var(--red);padding-left:14px}
 .parcela b{font:900 clamp(1.8rem,4.4vw,2.4rem)/1 Montserrat,sans-serif;color:var(--ink)}
 .parcela span{font-size:.9rem;color:var(--mut)}
+.recursos .ganha{border-top-color:#111}
+.recursos small{display:inline-block;font:800 .68rem Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
+.recursos .breve2 small{color:#fff;background:#111;padding:2px 7px;border-radius:5px}
+.painel{background:#fff}
+.painel .telas{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.painel .telas figure{margin:0;display:flex;flex-direction:column;gap:8px}
+.painel .telas img{max-height:520px;width:auto;max-width:100%;margin-inline:auto;object-fit:contain;background:#fdeaea}
+.painel figcaption{font:800 .9rem Montserrat,sans-serif;text-align:center}
+@media(max-width:860px){.painel .dois{grid-template-columns:1fr}}
+@media(max-width:520px){.painel .telas img{max-height:360px}}
 </style>
 </head>
 <body>
@@ -372,7 +382,8 @@ section{padding-block:56px}
   <div class="links">
     <a href="#como">Como funciona</a>
     <a href="#versoes">Versões</a>
-    <a href="#renda">Renda extra</a>
+    <a href="#painel">Painel</a>
+    <a href="#renda">Recursos</a>
     <a href="#clientes">Clientes</a>
     <a href="#contato">Contato</a>
     <a class="arenas" href="https://replaypro.com.br/arenas">Ver meus replays</a>
@@ -483,6 +494,26 @@ section{padding-block:56px}
   </div>
 </div></section>
 
+<section id="painel" class="painel"><div class="w dois">
+  <div class="txt">
+    <span class="kick">O painel da câmera</span>
+    <h2>Você conecta direto na câmera. <em>Ela é sua para sempre.</em></h2>
+    <p>Pelo celular ou pelo computador, você entra no painel da própria câmera, sem depender de sistema de terceiros. Tudo fica com você: o aparelho, o painel e os replays salvos nele.</p>
+    <ul class="lista">
+      <li>Imagem ao vivo da quadra</li>
+      <li>Jogo inteiro gravado</li>
+      <li>Live no YouTube</li>
+      <li>Logos dos patrocinadores</li>
+      <li>Wi-Fi, botões e duração</li>
+      <li>Replays mesmo sem internet</li>
+    </ul>
+  </div>
+  <div class="telas">
+    <figure class="cel"><img src="img/painel_inicio.webp" alt="Painel da câmera: imagem ao vivo, gravação, replays e live" loading="lazy"><figcaption>Início</figcaption></figure>
+    <figure class="cel"><img src="img/painel_opcoes.webp" alt="Painel da câmera: opções de internet, logos, YouTube e botões" loading="lazy"><figcaption>Opções</figcaption></figure>
+  </div>
+</div></section>
+
 <section class="fps2"><div class="w">
   <div class="num">60<small>quadros por segundo</small></div>
   <div class="t2">
@@ -491,21 +522,25 @@ section{padding-block:56px}
   </div>
 </div></section>
 
-<section class="prova"><div class="w">
+<section id="renda" class="prova"><div class="w">
   <div class="centro">
     <span class="kick">Tudo em uma câmera só</span>
-    <h2>Menos equipamento. Muito mais recursos.</h2>
-    <p>Um aparelho só que grava, faz o replay, transmite ao vivo e entrega tudo no app.</p>
+    <h2>Menos equipamento. <em>Mais recursos e renda extra.</em></h2>
+    <p>Um aparelho só que grava, faz o replay, transmite ao vivo e ainda abre novas formas de faturar com a quadra.</p>
   </div>
   <div class="recursos">
     <div><h3>Vários controles sem fio</h3><p>Bluetooth, sem instalação. Vários na mesma câmera, mais o botão no celular.</p></div>
     <div><h3>Áudio do ambiente</h3><p>Microfone embutido: replay, live e jogo inteiro com som.</p></div>
-    <div><h3>Jogo inteiro gravado</h3><p>Grava a partida completa com áudio e salva para baixar.</p></div>
-    <div><h3>Propaganda automática</h3><p>A logo da arena e dos patrocinadores entra sozinha em todo replay.</p></div>
     <div><h3>Liga sozinha</h3><p>Detecta movimento: grava quando tem jogo e descansa com a quadra vazia.</p></div>
     <div><h3>Replays na câmera</h3><p>Assiste e baixa pelo Wi-Fi dela, mesmo sem internet.</p></div>
     <div><h3>QR code no local</h3><p>O jogador lê o código e já cai nos replays daquela quadra.</p></div>
     <div><h3>Suporte à distância</h3><p>Atualizações e ajustes feitos de longe, sem visita técnica.</p></div>
+    <div class="ganha"><small>Renda extra</small><h3>Jogo inteiro gravado</h3><p>Grava a partida completa com áudio. Venda a gravação para o time.</p></div>
+    <div class="ganha"><small>Renda extra</small><h3>Patrocínio</h3><p>Logos da arena e dos patrocinadores em todo replay e na live, trocadas pelo painel.</p></div>
+    <div class="ganha"><small>Renda extra</small><h3>Controles extras</h3><p>Alugue controles de replay por horário ou por jogador.</p></div>
+    <div class="ganha"><small>Renda extra</small><h3>Replay pelo celular</h3><p>Treinadores pagam para marcar lances do próprio celular.</p></div>
+    <div class="ganha"><small>Renda extra</small><h3>Eventos e torneios</h3><p>Tira da quadra em minutos, aluga para eventos e transmite campeonatos ao vivo.</p></div>
+    <div class="ganha breve2"><small>Em breve</small><h3>Estatísticas do jogo</h3><p>Números da partida como serviço pago para times e atletas.</p></div>
   </div>
 </div></section>
 
@@ -530,8 +565,8 @@ section{padding-block:56px}
   <div class="txt">
     <span class="kick">Custo em 2 anos</span>
     <h2>Paga uma vez. <em>Sem mensalidade.</em></h2>
-    <div class="parcela"><b>12x de R$ 325</b><span>total R$ 3.900 por câmera</span></div>
-    <p><b>R$ 325 por mês durante 1 ano, e a câmera é sua.</b> Nos sistemas comuns são cerca de R$ 220 por mês para sempre, mais instalação e adesão. Com 2 anos de nuvem inclusos, em 2 anos são cerca de <b>R$ 3 mil a menos por câmera</b>.</p>
+    <div class="parcela"><b>R$ 3.900</b><span>à vista no Pix ou em até 12x no cartão</span></div>
+    <p><b>Paga uma vez e a câmera é sua.</b> Nos sistemas comuns são cerca de R$ 220 por mês para sempre, mais instalação e adesão. Com 2 anos de nuvem inclusos, em 2 anos são cerca de <b>R$ 3 mil a menos por câmera</b>.</p>
   </div>
   <div class="conta">
     <div>
@@ -542,7 +577,7 @@ section{padding-block:56px}
     <div class="nos">
       <div class="n">ReplayPro <b>R$ 3.900</b></div>
       <div class="p"><i style="width:55.9%;background:var(--red)"></i></div>
-      <div class="d">12x de R$ 325. Câmera sua, plug and play e 2 anos de nuvem inclusos</div>
+      <div class="d">À vista no Pix ou em até 12x no cartão. Câmera sua, plug and play e 2 anos de nuvem inclusos</div>
     </div>
   </div>
 </div></section>
@@ -637,22 +672,7 @@ section{padding-block:56px}
 
 
 
-<section id="renda" class="prova"><div class="w">
-  <div class="centro">
-    <span class="kick">Para o dono da quadra</span>
-    <h2>E ainda pode gerar renda extra</h2>
-    <p>A câmera é sua. Além de valorizar a quadra, ela abre outras formas de faturar.</p>
-  </div>
-  <div class="renda">
-    <div><h3>Jogo completo</h3><p>Venda a gravação do jogo inteiro para o time.</p></div>
-    <div><h3>Patrocínio</h3><p>Logos dos patrocinadores dentro do replay e da live, trocadas pelo painel.</p></div>
-    <div><h3>Controles extras</h3><p>Alugue controles de replay por horário ou por jogador.</p></div>
-    <div><h3>Replay pelo celular</h3><p>Treinadores pagam para marcar lances do próprio celular.</p></div>
-    <div><h3>Eventos</h3><p>Tira da quadra em minutos e aluga para torneios e festas.</p></div>
-    <div><h3>Lives de torneios</h3><p>Transmita campeonatos com placar e patrocinadores.</p></div>
-  </div>
-  <div class="centro"><span class="breve"><b>EM BREVE</b>Estatísticas do jogo como serviço pago</span></div>
-</div></section>
+
 
 <section class="tranq"><div class="w">
   <div class="centro">
