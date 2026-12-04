@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Câmera de replay para quadras: apertou o botão, o lance chega no app em 1 a 2 minutos. Live no YouTube, 60 quadros por segundo, sem mensalidade.">
+<meta name="description" content="Câmera de replay para quadras: apertou o botão, o lance chega no app em 1 a 2 minutos. Live no YouTube, 60 quadros por segundo e 2 anos de nuvem inclusos.">
 <meta property="og:title" content="ReplayPro Sports">
-<meta property="og:description" content="Apertou, salvou. Replay no app em 1 a 2 minutos, live no YouTube e sem mensalidade.">
+<meta property="og:description" content="Apertou, salvou. Replay no app em 1 a 2 minutos, live no YouTube e 2 anos de nuvem inclusos.">
 <meta property="og:image" content="https://sports.replaypro.com.br/img/og.jpg">
 <meta property="og:url" content="https://sports.replaypro.com.br/">
 <meta property="og:type" content="website">
@@ -107,6 +107,8 @@ section{padding-block:90px}
 .yt img{border-radius:14px}
 .yt span{position:absolute;left:12px;top:12px;background:var(--red);color:#fff;font:800 .75rem Montserrat,sans-serif;padding:5px 10px;border-radius:5px}
 .cel img{border-radius:22px;border:6px solid #111;max-height:440px;margin-inline:auto}
+.prova .grade.um{grid-template-columns:minmax(0,1fr) minmax(0,1.8fr)}
+@media(max-width:860px){.prova .grade.um{grid-template-columns:1fr}.grade.um .cel img{max-height:380px}.grade.um .cel figcaption{text-align:center}}
 @media(max-width:860px){.prova .grade{grid-template-columns:1fr 1fr}.yt{grid-column:1/-1}}
 
 /* renda */
@@ -267,6 +269,7 @@ section{padding-block:56px}
 .foto.par figure{margin:0;display:flex;flex-direction:column;gap:6px}
 .foto.par img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
 .foto.par figcaption{font:800 .85rem Montserrat,sans-serif;text-align:center}
+.foto.par figcaption small{display:block;font:400 .82rem Lato,sans-serif;color:var(--mut)}
 .fps2{background:#0f0f0f;color:#fff;padding-block:44px}
 .fps2 .w{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center}
 .fps2 .w>*{min-width:0}
@@ -354,7 +357,7 @@ section{padding-block:56px}
 .tres b{width:38px;height:38px;flex:none;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:900 1.05rem Montserrat,sans-serif}
 .tres span{font-size:.9rem;color:var(--mut);line-height:1.35}
 .tres strong{display:block;font:800 1rem Montserrat,sans-serif;color:var(--ink)}
-@media(max-width:760px){.tres{grid-template-columns:1fr;gap:8px}.tres>div::after{display:none}}
+@media(max-width:760px){.tres{gap:8px}.tres>div{flex-direction:column;text-align:center;padding:12px 6px;gap:6px}.tres>div:not(:last-child)::after{right:-9px}.tres strong{font-size:.86rem}.tres span{font-size:.76rem}}
 .tab table{min-width:480px}
 .centro h2 em{font-style:normal;color:var(--red)}
 .cel img{max-height:250px}
@@ -366,12 +369,127 @@ section{padding-block:56px}
 .recursos small{display:inline-block;font:800 .68rem Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
 .recursos .breve2 small{color:#fff;background:#111;padding:2px 7px;border-radius:5px}
 .painel{background:#fff}
-.painel .telas{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.painel .telas{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;max-width:640px;margin:26px auto 0}
 .painel .telas figure{margin:0;display:flex;flex-direction:column;gap:8px}
 .painel .telas img{max-height:520px;width:auto;max-width:100%;margin-inline:auto;object-fit:contain;background:#fdeaea}
 .painel figcaption{font:800 .9rem Montserrat,sans-serif;text-align:center}
 @media(max-width:860px){.painel .dois{grid-template-columns:1fr}}
 @media(max-width:520px){.painel .telas img{max-height:360px}}
+
+/* 04/12 compacto */
+.final .w{grid-template-columns:1fr}
+.final .txt{max-width:640px}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.tri figure{margin:0;position:relative;display:flex;flex-direction:column;gap:8px;min-width:0}
+.tri img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;background:#111}
+.tri span{position:absolute;left:8px;top:8px;background:var(--red);color:#fff;font:800 .7rem Montserrat,sans-serif;padding:4px 8px;border-radius:5px}
+.tri figcaption{font:800 1rem Montserrat,sans-serif;text-align:center}
+.tri figcaption small{display:block;font:400 .85rem Lato,sans-serif;color:var(--mut)}
+@media(max-width:760px){
+ .tri{gap:8px;margin-top:14px}.tri img{border-radius:10px}
+ .tri figcaption{font-size:.78rem}.tri figcaption small{font-size:.7rem}
+ .tri span{font-size:.58rem;padding:3px 6px;left:5px;top:5px}
+ .como2{padding-block:32px}.como2 .centro h2{font-size:1.6rem}
+ .tres{margin-top:14px}.tres>div{padding:8px 4px}.tres b{width:28px;height:28px;font-size:.85rem}
+ .tres>div::after{display:none!important}
+ .tres span{font-size:0}.tres strong{font-size:.8rem}
+ .faixa .w{grid-template-columns:repeat(3,1fr)!important;gap:10px 6px;padding-block:14px}
+ .faixa .w>div:last-child{grid-column:auto!important}
+ .faixa b{font-size:1rem}.faixa span{font-size:.72rem;display:block;line-height:1.2}
+}
+
+/* 04/12 celular: tudo abaixo do topo compacto e no mesmo ritmo */
+@media(max-width:760px){
+ section{padding-block:34px}
+ .centro{gap:6px}
+ .kick{font-size:.68rem;letter-spacing:.14em}
+ .centro h2,.txt h2,.brasil h2{font-size:1.45rem;line-height:1.12}
+ .centro p,.brasil p{font-size:.9rem}
+ /* esportes: 4 numa linha */
+ .cartoes{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:16px}
+ .cartoes figure{border-radius:10px;aspect-ratio:3/4}
+ .cartoes figcaption{font-size:.66rem;left:6px;right:6px;bottom:6px;line-height:1.15}
+ .cartoes figcaption::before{width:14px;height:3px;margin-bottom:4px}
+ .mais{gap:5px;margin-top:12px}.mais span{font-size:.62rem;width:100%;text-align:center}
+ .mais i{font-size:.72rem;padding:3px 9px}
+ /* versões */
+ .foto.par{margin-top:16px!important;gap:8px}
+ .foto.par img{aspect-ratio:1/1;border-radius:10px}
+ .foto.par figcaption{font-size:.8rem}.foto.par figcaption small{font-size:.7rem}
+ /* painel */
+ .painel .telas{gap:10px;margin-top:16px;max-width:300px}
+ .painel .telas img{max-height:250px;border-width:4px;border-radius:14px}
+ /* recursos em etiquetas */
+ .recursos{display:flex!important;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:16px}
+ .recursos div{padding:6px 11px;border-radius:999px;border:1.5px solid #eadede;border-top-width:1.5px;background:#fff}
+ .recursos .ganha{border-color:var(--red);background:#fff5f5}
+ .recursos .breve2{border-color:#111;background:#fff}
+ .recursos h3{font-size:.74rem;margin:0;white-space:nowrap}
+ .recursos small,.recursos p{display:none}
+ /* preço */
+ .eco{padding-block:34px}.eco .w{gap:16px}
+ .parcela b{font-size:1.7rem}.eco .txt p{font-size:.86rem}
+ .conta{padding:12px;gap:10px}.conta .n{font-size:.8rem}.conta .p{height:14px}.conta .d{font-size:.72rem}
+ /* clientes */
+ .brasil{padding-block:30px}.brasil .w{gap:10px}.brasil p{margin:4px 0 10px}
+ .ufs span{font-size:.78rem;padding:4px 10px}
+ .fila{margin-top:16px}.fila .rolo div{width:48px;height:48px;border-radius:8px}
+ /* garantia: 3 lado a lado */
+ .tranq .cards{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px;margin-top:16px}
+ .tranq .cards div{padding:10px 8px;border-radius:12px;border-width:1.5px;text-align:center;gap:3px}
+ .tranq .cards b{font-size:.82rem}
+ .tranq h3{font-size:.72rem}
+ .tranq .cards p{font-size:.68rem;line-height:1.3}
+ /* faq */
+ .faq .lista-faq{margin-top:16px;gap:6px}
+ .faq summary{font-size:.86rem;padding:11px 0}
+ .faq details p{font-size:.84rem}
+ /* selos */
+ .selos{padding-block:26px}.selos .w{gap:12px}.selos .imgs img{height:58px}
+ .selos .txt p{font-size:.84rem}
+ /* final */
+ .final .w{padding-block:34px}.final .txt p{font-size:.9rem}
+ .final .btn{padding:11px 18px;font-size:.88rem}
+}
+h1,h2,h3{text-wrap:balance}.centro p,.brasil p,.txt p{text-wrap:pretty}
+
+/* 04/12 ajustes 4 */
+.impacto{display:block;width:100%;max-width:760px;margin:18px auto 0;border-radius:18px;background:#fff}
+.tri figure .logo-live{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(3.2em + 18px);width:22%;aspect-ratio:1;background:#fff;border-radius:8px;display:grid;place-items:center;padding:4px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.tri figure .logo-live img{aspect-ratio:auto;width:100%;height:auto;border-radius:0;background:none;object-fit:contain}
+.parcela b small{font:800 1rem Montserrat,sans-serif;color:var(--mut);vertical-align:middle}
+.rec2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px;max-width:900px;margin-inline:auto}
+.rec2 ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rec2 li{display:flex;gap:10px;align-items:baseline;font-weight:700}
+.rec2 .feat{background:#fff;border-radius:18px;padding:22px 24px;align-content:center}
+.feat li::before{content:"✓";color:var(--red);font-weight:900}
+.ganhe{background:var(--red);color:#fff;border-radius:18px;padding:22px 24px;display:grid;gap:12px}
+.ganhe h3{font:900 1.2rem Montserrat,sans-serif;margin:0}
+.ganhe li::before{content:"$";font:900 .8rem Montserrat,sans-serif;background:#fff;color:var(--red);width:20px;height:20px;border-radius:50%;display:grid;place-items:center;flex:none;transform:translateY(3px)}
+@media(max-width:760px){
+ .impacto{border-radius:10px;margin-top:12px}
+ .rec2{grid-template-columns:1fr;gap:10px;margin-top:16px}
+ .rec2 .feat,.ganhe{padding:14px 16px;border-radius:12px}
+ .rec2 ul{gap:7px}.rec2 li{font-size:.86rem}
+ .ganhe h3{font-size:1rem}
+ .tri figure .logo-live{border-radius:5px;padding:2px;bottom:calc(3.4em + 14px)}
+}
+
+/* 04/12 ajustes 5 */
+.final .acoes{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:760px){
+ .faq .lista-faq{grid-template-columns:1fr 1fr;gap:6px}
+ .faq details{padding:0 10px;border-radius:10px}
+ .faq details[open]{grid-column:1/-1}
+ .faq details:last-child:nth-child(odd){grid-column:1/-1}
+ .faq summary{font-size:.74rem;padding:9px 0;line-height:1.25;align-items:center}
+ .faq summary::after{font-size:1rem}
+ .faq details p{font-size:.8rem;margin-bottom:10px}
+ .final .w{padding-block:26px;gap:10px}
+ .final .txt{gap:10px;display:flex;flex-direction:column}
+ .final h2{font-size:1.3rem}.final .txt p{margin:0;font-size:.84rem}
+ .final .btn{padding:9px 14px;font-size:.8rem;flex:1 1 auto;justify-content:center}
+}
 </style>
 </head>
 <body>
@@ -396,7 +514,7 @@ section{padding-block:56px}
   <div class="texto">
     <span class="selo"><i></i>ReplayPro Sports</span>
     <h1>Lance bonito? <em>Apertou, salvou.</em></h1>
-    <p>Câmera de replay e live sem fio, para qualquer esporte. O replay chega no celular em 1 a 2 minutos.</p>
+    <p>Câmera de replay e live sem fio para qualquer esporte. Um dispositivo versátil, inteligente e robusto.</p>
     <div class="acoes">
       <a class="btn" href="#contato">Quero na minha quadra</a>
       <a class="btn out" href="#como">Como funciona</a>
@@ -409,8 +527,8 @@ section{padding-block:56px}
 <div class="faixa"><div class="w">
   <div><b>Plug and play</b><span>liga e conecta no Wi-Fi</span></div>
   <div><b>1 a 2 min</b><span>replay no app</span></div>
-  <div><b>Ao vivo</b><span>no YouTube</span></div>
-  <div><b>Sem mensalidade</b><span>2 anos de nuvem grátis</span></div>
+  <div><b>60 fps</b><span>a bola não borra</span></div>
+  <div><b>2 anos de nuvem</b><span>inclusos na compra</span></div>
   <div><b>12 meses</b><span>de garantia contra defeito</span></div>
 </div></div>
 
@@ -418,37 +536,25 @@ section{padding-block:56px}
 <section id="como" class="como2"><div class="w">
   <div class="centro">
     <span class="kick">Como funciona</span>
-    <h2>Um botão. <em>O lance no celular.</em></h2>
+    <h2>Um botão. <em>O&nbsp;lance no celular.</em></h2>
   </div>
   <div class="tres">
-    <div><b>1</b><span><strong>Aperta o botão</strong>No controle sem fio ou no celular</span></div>
-    <div><b>2</b><span><strong>Chega no app</strong>Em 1 a 2 minutos, com áudio e a logo da arena</span></div>
-    <div><b>3</b><span><strong>Baixa e compartilha</strong>WhatsApp ou redes, direto do app</span></div>
+    <div><b>1</b><span><strong>Aperta o botão</strong>No controle ou no celular</span></div>
+    <div><b>2</b><span><strong>Chega no app</strong>Em 1 a 2 minutos</span></div>
+    <div><b>3</b><span><strong>Compartilha</strong>WhatsApp e redes</span></div>
   </div>
-</div></section>
-
-<section><div class="w">
-  <div class="centro">
-    <span class="kick">Veja na prática</span>
-    <h2>Replay, live e replay com IA</h2>
-    <p>O que a câmera entrega no dia a dia da quadra, sem ninguém operando.</p>
-  </div>
-  <div class="prova" style="background:none"><div class="grade">
-    <figure class="cel"><img src="img/11_app_replays.webp" alt="App com os replays"><figcaption>Replays no app<small>Por quadra, dia e horário.</small></figcaption></figure>
-    <figure class="cel"><img src="img/03_replays_tenis.jpg" alt="Replay de tênis no app"><figcaption>Assiste e baixa<small>Com áudio e a logo da arena.</small></figcaption></figure>
-    <figure class="yt"><span>AO VIVO · YouTube</span><img src="img/lance_logos.jpg" alt="Live no YouTube com as logos"><figcaption>Live com as logos da arena e dos patrocinadores<small>Torneio, final de campeonato ou jogo de sexta.</small></figcaption></figure>
-  </div></div>
-  <div class="ia-segue">
-    <img src="img/ia_segue.jpg" alt="A IA recorta o replay na vertical seguindo o jogador" loading="lazy">
-    <div><h3>Replay com IA</h3><p>A IA acompanha a jogada e corta o replay na vertical, com o jogador sempre no centro. Sai pronto para Stories e feed, sem editar nada.</p></div>
+  <div class="tri">
+    <figure><img src="img/11_app_replays.webp" alt="App com os replays" style="object-position:top" loading="lazy"><figcaption>Replay no app<small>Normal, Stories ou Quadrado</small></figcaption></figure>
+    <figure><img src="img/ia_segue.jpg" alt="A IA recorta o replay na vertical seguindo o jogador" loading="lazy"><figcaption>Replay com IA<small>Segue o jogador na vertical</small></figcaption></figure>
+    <figure><span>AO VIVO</span><img src="img/lance_logos.jpg" alt="Live no YouTube com as logos" style="object-position:20% center" loading="lazy"><i class="logo-live"><img src="img/logo.png" alt=""></i><figcaption>Live no YouTube<small>Com um clique, já transmite</small></figcaption></figure>
   </div>
 </div></section>
 
 <section class="esp"><div class="w">
   <div class="centro">
-    <span class="kick">Para qualquer esporte</span>
-    <h2>Uma câmera, todas as quadras</h2>
-    <p>Imagens reais gravadas por câmeras ReplayPro nas quadras dos nossos clientes.</p>
+    <span class="kick">Esportes</span>
+    <h2>Serve para qualquer quadra</h2>
+    <p>Imagens reais de câmeras ReplayPro em clientes.</p>
   </div>
   <div class="cartoes">
     <figure><img src="img/esportes/society.jpg" alt="Futebol society gravado pela ReplayPro" loading="lazy"><figcaption>Futebol society</figcaption></figure>
@@ -463,148 +569,75 @@ section{padding-block:56px}
   <div class="centro">
     <span class="kick">Duas versões</span>
     <h2>Na tomada ou com bateria</h2>
-    <p>As duas tiram e colocam em minutos: deixa na quadra o dia todo ou leva para um evento e aluga quando a quadra está parada.</p>
+    <p>Fixa na quadra ou móvel no tripé.</p>
   </div>
-  <div class="foto par" style="margin-top:26px;max-width:760px;margin-inline:auto"><figure><img src="img/mastro_tomada.jpg" alt="ReplayPro na tomada, no mastro"><figcaption>Na tomada</figcaption></figure><figure><img src="img/cam_tripe_quadra.jpg" alt="ReplayPro com bateria, no tripé" style="object-position:center 75%"><figcaption>Com bateria</figcaption></figure></div>
-  <div class="versoes">
-    <div class="versao">
-      <div class="c">
-        <h3><small>ReplayPro na tomada</small>Liga e trabalha o dia todo</h3>
-        <ul>
-          <li>Ideal para ficar na quadra: mastro, parede ou tripé</li>
-          <li>Suporte em metal anti-impacto com inclinação ajustável</li>
-          <li>Chapéu de proteção contra sol, chuva e bolada</li>
-          <li>Caixa vedada, testada contra água</li>
-          <li>Tira em minutos para alugar em eventos</li>
-        </ul>
-      </div>
-    </div>
-    <div class="versao">
-      <div class="c">
-        <h3><small>ReplayPro com bateria</small>Vai para qualquer lugar</h3>
-        <ul>
-          <li>Tudo o que a versão na tomada faz, com bateria de cerca de 4 h</li>
-          <li>Não precisa de tomada: monta no tripé em minutos</li>
-          <li>Torneios, eventos, praia, aulas e treinos</li>
-          <li>Na aula, o professor marca os lances e cada aluno assiste sozinho no app ou no site</li>
-          <li>Leva de uma quadra para outra no mesmo dia</li>
-        </ul>
-      </div>
-    </div>
-  </div>
+  <div class="foto par" style="margin-top:26px;max-width:760px;margin-inline:auto"><figure><img src="img/mastro_tomada.jpg" alt="ReplayPro na tomada, no mastro"><figcaption>Na tomada<small>Fica na quadra o dia todo</small></figcaption></figure><figure><img src="img/cam_tripe_quadra.jpg" alt="ReplayPro com bateria, no tripé" style="object-position:center 15%"><figcaption>Com bateria<small>Cerca de 4 h, para eventos e aulas</small></figcaption></figure></div>
+  <img class="impacto" src="img/explodida.jpg" alt="Por dentro da ReplayPro Sports: absorção de impacto, metal anti-impacto, casca vedada e chapéu de proteção" loading="lazy">
 </div></section>
 
-<section id="painel" class="painel"><div class="w dois">
-  <div class="txt">
+<section id="painel" class="painel"><div class="w">
+  <div class="centro">
     <span class="kick">O painel da câmera</span>
-    <h2>Você conecta direto na câmera. <em>Ela é sua para sempre.</em></h2>
-    <p>Pelo celular ou pelo computador, você entra no painel da própria câmera, sem depender de sistema de terceiros. Tudo fica com você: o aparelho, o painel e os replays salvos nele.</p>
-    <ul class="lista">
-      <li>Imagem ao vivo da quadra</li>
-      <li>Jogo inteiro gravado</li>
-      <li>Live no YouTube</li>
-      <li>Logos dos patrocinadores</li>
-      <li>Wi-Fi, botões e duração</li>
-      <li>Replays mesmo sem internet</li>
-    </ul>
+    <h2>Configura tudo pelo celular</h2>
+    <p>Ao vivo, gravações, live no YouTube, inserção de patrocinadores e botões.</p>
   </div>
   <div class="telas">
-    <figure class="cel"><img src="img/painel_inicio.webp" alt="Painel da câmera: imagem ao vivo, gravação, replays e live" loading="lazy"><figcaption>Início</figcaption></figure>
-    <figure class="cel"><img src="img/painel_opcoes.webp" alt="Painel da câmera: opções de internet, logos, YouTube e botões" loading="lazy"><figcaption>Opções</figcaption></figure>
+    <figure class="cel"><img src="img/painel_inicio.webp" alt="Painel da câmera: imagem ao vivo, gravação, replays e live" loading="lazy"></figure>
+    <figure class="cel"><img src="img/painel_opcoes.webp" alt="Painel da câmera: opções de internet, logos, YouTube e botões" loading="lazy"></figure>
   </div>
 </div></section>
 
-<section class="fps2"><div class="w">
-  <div class="num">60<small>quadros por segundo</small></div>
-  <div class="t2">
-    <h2>Padrão de transmissão esportiva</h2>
-    <p>Sensor Sony gravando a 60 quadros por segundo: a bola não borra e a câmera lenta sai de verdade.</p>
-  </div>
-</div></section>
+
 
 <section id="renda" class="prova"><div class="w">
   <div class="centro">
     <span class="kick">Tudo em uma câmera só</span>
-    <h2>Menos equipamento. <em>Mais recursos e renda extra.</em></h2>
-    <p>Um aparelho só que grava, faz o replay, transmite ao vivo e ainda abre novas formas de faturar com a quadra.</p>
+    <h2>Menos equipamento. <em>Mais renda.</em></h2>
   </div>
-  <div class="recursos">
-    <div><h3>Vários controles sem fio</h3><p>Bluetooth, sem instalação. Vários na mesma câmera, mais o botão no celular.</p></div>
-    <div><h3>Áudio do ambiente</h3><p>Microfone embutido: replay, live e jogo inteiro com som.</p></div>
-    <div><h3>Liga sozinha</h3><p>Detecta movimento: grava quando tem jogo e descansa com a quadra vazia.</p></div>
-    <div><h3>Replays na câmera</h3><p>Assiste e baixa pelo Wi-Fi dela, mesmo sem internet.</p></div>
-    <div><h3>QR code no local</h3><p>O jogador lê o código e já cai nos replays daquela quadra.</p></div>
-    <div><h3>Suporte à distância</h3><p>Atualizações e ajustes feitos de longe, sem visita técnica.</p></div>
-    <div class="ganha"><small>Renda extra</small><h3>Jogo inteiro gravado</h3><p>Grava a partida completa com áudio. Venda a gravação para o time.</p></div>
-    <div class="ganha"><small>Renda extra</small><h3>Patrocínio</h3><p>Logos da arena e dos patrocinadores em todo replay e na live, trocadas pelo painel.</p></div>
-    <div class="ganha"><small>Renda extra</small><h3>Controles extras</h3><p>Alugue controles de replay por horário ou por jogador.</p></div>
-    <div class="ganha"><small>Renda extra</small><h3>Replay pelo celular</h3><p>Treinadores pagam para marcar lances do próprio celular.</p></div>
-    <div class="ganha"><small>Renda extra</small><h3>Eventos e torneios</h3><p>Tira da quadra em minutos, aluga para eventos e transmite campeonatos ao vivo.</p></div>
-    <div class="ganha breve2"><small>Em breve</small><h3>Estatísticas do jogo</h3><p>Números da partida como serviço pago para times e atletas.</p></div>
+  <div class="rec2">
+    <ul class="feat">
+      <li>Jogo inteiro e replays na memória da câmera</li>
+      <li>Vários controles sem fio</li>
+      <li>Áudio do ambiente</li>
+      <li>Painel de patrocinadores</li>
+    </ul>
+    <div class="ganhe">
+      <h3>Ganhe dinheiro com a câmera</h3>
+      <ul>
+        <li>Alugue para eventos e torneios</li>
+        <li>Venda o jogo completo para o time</li>
+        <li>Botão extra por horário</li>
+        <li>Venda espaço para patrocinadores</li>
+      </ul>
+    </div>
   </div>
-</div></section>
-
-<section class="escuro"><div class="w">
-  <div class="txt" style="text-align:center;align-items:center">
-    <span class="kick">O diferencial</span>
-    <h2><em>ReplayPro</em> x sistemas comuns</h2>
-  </div>
-  <div class="tab"><table>
-    <thead><tr><th></th><th>ReplayPro</th><th>Sistemas comuns</th></tr></thead>
-    <tbody>
-      <tr><td>Custo</td><td>Paga uma vez</td><td>~R$ 220 por mês por câmera</td></tr>
-      <tr><td>Instalação</td><td>Plug and play</td><td>Cabos e visita de técnico</td></tr>
-      <tr><td>Imagem</td><td>60 quadros por segundo</td><td>Geralmente 30</td></tr>
-      <tr><td>Live e jogo inteiro</td><td>Na própria câmera</td><td>Outro serviço ou não tem</td></tr>
-      <tr><td>Sem internet</td><td>Replays salvos na câmera</td><td>Geralmente só na nuvem</td></tr>
-    </tbody>
-  </table></div>
 </div></section>
 
 <section class="eco"><div class="w">
   <div class="txt">
-    <span class="kick">Custo em 2 anos</span>
-    <h2>Paga uma vez. <em>Sem mensalidade.</em></h2>
-    <div class="parcela"><b>R$ 3.900</b><span>à vista no Pix ou em até 12x no cartão</span></div>
-    <p><b>Paga uma vez e a câmera é sua.</b> Nos sistemas comuns são cerca de R$ 220 por mês para sempre, mais instalação e adesão. Com 2 anos de nuvem inclusos, em 2 anos são cerca de <b>R$ 3 mil a menos por câmera</b>.</p>
+    <span class="kick">Investimento</span>
+    <h2>Quanto custa <em>a ReplayPro Sports</em></h2>
+    <div class="parcela"><b><small>12x de</small> R$ 390</b><span>no cartão (total R$ 4.680) ou R$ 3.900 à vista no Pix</span></div>
+    <p>Em 2 anos, até <b>R$ 3 mil a menos por câmera</b> do que um sistema com mensalidade.</p>
   </div>
   <div class="conta">
     <div>
-      <div class="n">Sistema com mensalidade, 1 câmera, 2 anos <b>R$ 6.980</b></div>
+      <div class="n">Com mensalidade, 2 anos <b>R$ 6.980</b></div>
       <div class="p"><i style="width:17.2%;background:#555"></i><i style="width:7.2%;background:#888"></i><i style="width:75.6%;background:#2a2a2a"></i></div>
-      <div class="d">Instalação R$ 1.200 + adesão R$ 500 + 24 meses de R$ 220</div>
+      <div class="d">Instalação, adesão e R$ 220 todo mês. O custo só cresce e, se parar de pagar, fica sem nada.</div>
     </div>
     <div class="nos">
-      <div class="n">ReplayPro <b>R$ 3.900</b></div>
-      <div class="p"><i style="width:55.9%;background:var(--red)"></i></div>
-      <div class="d">À vista no Pix ou em até 12x no cartão. Câmera sua, plug and play e 2 anos de nuvem inclusos</div>
+      <div class="n">ReplayPro, 12x de R$ 390 <b>R$ 4.680</b></div>
+      <div class="p"><i style="width:67%;background:var(--red)"></i></div>
+      <div class="d">Ou R$ 3.900 à vista no Pix. A câmera é sua, com 2 anos de nuvem inclusos.</div>
     </div>
   </div>
 </div></section>
-
-<section class="escuro"><div class="w dois inv">
-  <div class="foto"><img src="img/explodida.jpg" alt="Vista explodida da câmera ReplayPro Sports"></div>
-  <div class="txt">
-    <span class="kick">Feita para a quadra</span>
-    <h2>Feita para aguentar <em>o dia a dia da quadra.</em></h2>
-    <p>Bolada, sol e chuva. Por dentro, estrutura em metal anti-impacto; por fora, casca vedada com curvas que espalham o impacto.</p>
-    <ul class="lista">
-      <li>Estrutura interna em metal anti-impacto</li>
-      <li>Casca vedada e resistente</li>
-      <li>Curvas que espalham o impacto</li>
-      <li>Chapéu e bordas de borracha</li>
-      <li>Lente grande-angular</li>
-      <li>Replays salvos mesmo sem internet</li>
-    </ul>
-  </div>
-</div></section>
-
-
 
 <section id="clientes" class="brasil"><div class="w cl">
   <div>
     <h2>Clientes em todo o Brasil</h2>
-    <p>Society, tênis, beach tennis, areia e poliesportiva. Arenas, clubes e escolinhas que postam replays todos os dias.</p>
+    <p>Arenas, clubes e escolinhas que postam replays todos os dias.</p>
     <div class="ufs"><span>MG</span><span>SP</span><span>PR</span><span>BA</span><span>PA</span></div>
   </div>
 </div>
@@ -670,20 +703,16 @@ section{padding-block:56px}
 </div></div>
 </section>
 
-
-
-
-
 <section class="tranq"><div class="w">
   <div class="centro">
-    <span class="kick">Compra sem susto</span>
-    <h2>Deu defeito? A gente resolve.</h2>
-    <p>Quem compra a ReplayPro não fica sozinho. Nós mesmos fabricamos, cuidamos e consertamos. <a href="termos.html#garantia" style="color:inherit;font-weight:700">Ver o termo de garantia</a></p>
+    <span class="kick">Garantia e suporte</span>
+    <h2>Reparo rápido</h2>
+    <p>Nós mesmos fabricamos e consertamos. <a href="termos.html#garantia" style="color:inherit;font-weight:700">Ver o termo de garantia</a></p>
   </div>
   <div class="cards">
-    <div><b>12 meses</b><h3>De garantia</h3><p>Qualquer defeito de funcionamento no primeiro ano, a gente conserta ou troca sem custo.</p></div>
-    <div><b>Manutenção</b><h3>Feita por quem fabrica</h3><p>Queimou por raio ou rede elétrica, quebrou, ou passou da garantia? Fazemos o conserto com peças originais, com orçamento antes.</p></div>
-    <div><b>À distância</b><h3>Suporte sem visita</h3><p>Ajustes e atualizações feitos de longe. Na maioria das vezes resolve sem tirar a câmera do lugar.</p></div>
+    <div><b>12 meses</b><h3>De garantia</h3><p>Conserto ou troca sem custo.</p></div>
+    <div><b>Manutenção</b><h3>Por quem fabrica</h3><p>Peças originais, orçamento antes.</p></div>
+    <div><b>À distância</b><h3>Suporte sem visita</h3><p>Ajustes e atualizações feitos de longe.</p></div>
   </div>
 </div></section>
 
@@ -693,7 +722,7 @@ section{padding-block:56px}
     <h2>Antes de comprar</h2>
   </div>
   <div class="lista-faq">
-    <details><summary>Tem mensalidade?</summary><p>Não. Você compra a câmera e ela é sua. A nuvem dos replays vem grátis por 2 anos.</p></details>
+    <details><summary>Tem mensalidade?</summary><p>Nos 2 primeiros anos, não: a nuvem dos replays vem inclusa na compra. Depois, o plano de nuvem é opcional e a câmera continua funcionando sem ele.</p></details>
     <details><summary>Preciso de técnico para instalar?</summary><p>Não. Prende no mastro ou na parede (ou no tripé), liga e conecta no Wi-Fi pelo celular. Sem computador e sem cabo de rede.</p></details>
     <details><summary>E se a internet cair?</summary><p>A câmera continua gravando e guarda os replays nela mesma. Dá para assistir e baixar pelo Wi-Fi da própria câmera, e tudo sobe para o app quando a internet volta.</p></details>
     <details><summary>Serve para quais esportes?</summary><p>Futebol, tênis, beach tennis, vôlei, futevôlei, padel, basquete, badminton, tênis de mesa e outros. A lente grande-angular pega a quadra inteira.</p></details>
@@ -708,22 +737,19 @@ section{padding-block:56px}
   <div class="txt">
     <span class="kick">Quem faz</span>
     <h2>Tecnologia brasileira, <em>feita em Itajubá.</em></h2>
-    <p>A ReplayPro é uma startup incubada na INCIT, a incubadora de empresas de base tecnológica de Itajubá, e faz parte do Itajubá Hard Tech. Hardware, software e nuvem desenvolvidos por nós, com suporte direto de quem fez.</p>
+    <p>Startup incubada na INCIT e parte do Itajubá Hard Tech. Hardware, software e nuvem desenvolvidos por nós.</p>
   </div>
 </div></section>
 
 <section id="contato" class="final"><div class="w">
   <div class="txt">
-    <span class="kick" style="color:#fff">ReplayPro Sports</span>
     <h2>Leve a ReplayPro Sports <em style="color:#111">para a sua quadra.</em></h2>
-    <p>Você compra e a câmera é sua. Garantia de 12 meses e nuvem grátis por 2 anos.<br>Para quadras, arenas, clubes, franquias, escolinhas, treinadores e eventos.</p>
-    <div class="acoes" style="display:flex;gap:12px;flex-wrap:wrap">
-      <a class="btn" style="background:#111;border-color:#111" href="https://wa.me/553591129315?text=Ol%C3%A1!%20Quero%20saber%20da%20ReplayPro%20Sports." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    <p>Quadras, arenas, clubes, escolinhas, treinadores e eventos.</p>
+    <div class="acoes">
+      <a class="btn" style="background:#111;border-color:#111" href="https://wa.me/553591129315?text=Ol%C3%A1!%20Quero%20saber%20da%20ReplayPro%20Sports." target="_blank" rel="noopener">WhatsApp (35) 9112-9315</a>
       <a class="btn out" href="mailto:contato@replaypro.com.br">contato@replaypro.com.br</a>
     </div>
-    <p style="margin:0;font-weight:700">WhatsApp (35) 9112-9315</p>
   </div>
-  <div class="cam"><img src="img/cam_final.jpg" alt="Câmera ReplayPro de frente" loading="lazy"></div>
 </div></section>
 
 <footer><div class="w">
