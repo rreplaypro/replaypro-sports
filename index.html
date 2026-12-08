@@ -490,6 +490,44 @@ h1,h2,h3{text-wrap:balance}.centro p,.brasil p,.txt p{text-wrap:pretty}
  .final h2{font-size:1.3rem}.final .txt p{margin:0;font-size:.84rem}
  .final .btn{padding:9px 14px;font-size:.8rem;flex:1 1 auto;justify-content:center}
 }
+
+/* 07/12 */
+.tri.dois{grid-template-columns:repeat(2,minmax(0,1fr));width:calc((200% - 14px)/3 + 0px);max-width:100%;margin-inline:auto}
+.tri .dur{position:absolute;right:8px;top:8px;background:rgba(0,0,0,.65);color:#fff;font:800 .7rem Montserrat,sans-serif;font-style:normal;padding:4px 8px;border-radius:5px}
+#versoes .foto.par{max-width:860px!important}
+.impacto{max-width:460px}
+.conta .cab{font:800 .72rem Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.conta .n span{display:flex;flex-direction:column}
+.conta .n small{font:400 .78rem Lato,sans-serif;color:var(--mut)}
+.ganhe li::before{content:"↗"}
+@media(max-width:600px){
+ .tri.dois{gap:8px;width:calc((200% - 8px)/3)}
+ .tri .dur{font-size:.58rem;padding:3px 6px;right:5px;top:5px}
+ .impacto{max-width:62%}
+ .conta .n small{font-size:.66rem}
+}
+
+/* 07/12 (2) */
+.tri.quatro{grid-template-columns:repeat(4,minmax(0,1fr))}
+.painel .telas.iguais{max-width:620px;align-items:start}
+.painel .telas.iguais img{width:100%;height:auto;max-height:none;object-fit:initial}
+@media(max-width:600px){
+ .tri.quatro{gap:6px}
+ .tri.quatro figcaption{font-size:.7rem}.tri.quatro figcaption small{font-size:.62rem}
+ .painel .telas.iguais{max-width:360px;gap:10px}
+ .painel .telas.iguais img{max-height:none;border-width:4px;border-radius:14px}
+}
+
+/* 07/12 (3) */
+.painel .telas.iguais{max-width:440px}
+.painel .telas.iguais img{aspect-ratio:560/1455}
+@media(max-width:600px){
+ .tri.quatro{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}
+ .tri.quatro img{aspect-ratio:4/5}
+ .tri.quatro figcaption{font-size:.9rem}.tri.quatro figcaption small{font-size:.75rem}
+ .tri.quatro span{font-size:.65rem;padding:4px 7px;left:7px;top:7px}
+ .painel .telas.iguais{max-width:290px}
+}
 </style>
 </head>
 <body>
@@ -543,27 +581,14 @@ h1,h2,h3{text-wrap:balance}.centro p,.brasil p,.txt p{text-wrap:pretty}
     <div><b>2</b><span><strong>Chega no app</strong>Em 1 a 2 minutos</span></div>
     <div><b>3</b><span><strong>Compartilha</strong>WhatsApp e redes</span></div>
   </div>
-  <div class="tri">
+  <div class="tri quatro">
     <figure><img src="img/11_app_replays.webp" alt="App com os replays" style="object-position:top" loading="lazy"><figcaption>Replay no app<small>Normal, Stories ou Quadrado</small></figcaption></figure>
     <figure><img src="img/ia_segue.jpg" alt="A IA recorta o replay na vertical seguindo o jogador" loading="lazy"><figcaption>Replay com IA<small>Segue o jogador na vertical</small></figcaption></figure>
     <figure><span>AO VIVO</span><img src="img/lance_logos.jpg" alt="Live no YouTube com as logos" style="object-position:20% center" loading="lazy"><i class="logo-live"><img src="img/logo.png" alt=""></i><figcaption>Live no YouTube<small>Com um clique, já transmite</small></figcaption></figure>
+    <figure><span>▶ 1:30:00</span><img src="img/jogo_completo.jpg" alt="Gravação do jogo completo" style="object-position:40% center" loading="lazy"><figcaption>Jogo completo<small>Gravado inteiro na memória da câmera</small></figcaption></figure>
   </div>
 </div></section>
 
-<section class="esp"><div class="w">
-  <div class="centro">
-    <span class="kick">Esportes</span>
-    <h2>Serve para qualquer quadra</h2>
-    <p>Imagens reais de câmeras ReplayPro em clientes.</p>
-  </div>
-  <div class="cartoes">
-    <figure><img src="img/esportes/society.jpg" alt="Futebol society gravado pela ReplayPro" loading="lazy"><figcaption>Futebol society</figcaption></figure>
-    <figure><img src="img/esportes/tenis.jpg" alt="Tênis gravado pela ReplayPro" loading="lazy"><figcaption>Tênis</figcaption></figure>
-    <figure><img src="img/esportes/beach.jpg" alt="Beach tennis gravado pela ReplayPro" loading="lazy"><figcaption>Beach tennis</figcaption></figure>
-    <figure><img src="img/esportes/futevolei.jpg" alt="Futevôlei gravado pela ReplayPro" loading="lazy"><figcaption>Futevôlei</figcaption></figure>
-  </div>
-  <div class="mais"><span>E também</span><i>Vôlei</i><i>Padel</i><i>Futsal</i><i>Basquete</i><i>Badminton</i><i>Tênis de mesa</i></div>
-</div></section>
 
 <section id="versoes" class="prova"><div class="w">
   <div class="centro">
@@ -573,65 +598,6 @@ h1,h2,h3{text-wrap:balance}.centro p,.brasil p,.txt p{text-wrap:pretty}
   </div>
   <div class="foto par" style="margin-top:26px;max-width:760px;margin-inline:auto"><figure><img src="img/mastro_tomada.jpg" alt="ReplayPro na tomada, no mastro"><figcaption>Na tomada<small>Fica na quadra o dia todo</small></figcaption></figure><figure><img src="img/cam_tripe_quadra.jpg" alt="ReplayPro com bateria, no tripé" style="object-position:center 15%"><figcaption>Com bateria<small>Cerca de 4 h, para eventos e aulas</small></figcaption></figure></div>
   <img class="impacto" src="img/explodida.jpg" alt="Por dentro da ReplayPro Sports: absorção de impacto, metal anti-impacto, casca vedada e chapéu de proteção" loading="lazy">
-</div></section>
-
-<section id="painel" class="painel"><div class="w">
-  <div class="centro">
-    <span class="kick">O painel da câmera</span>
-    <h2>Configura tudo pelo celular</h2>
-    <p>Ao vivo, gravações, live no YouTube, inserção de patrocinadores e botões.</p>
-  </div>
-  <div class="telas">
-    <figure class="cel"><img src="img/painel_inicio.webp" alt="Painel da câmera: imagem ao vivo, gravação, replays e live" loading="lazy"></figure>
-    <figure class="cel"><img src="img/painel_opcoes.webp" alt="Painel da câmera: opções de internet, logos, YouTube e botões" loading="lazy"></figure>
-  </div>
-</div></section>
-
-
-
-<section id="renda" class="prova"><div class="w">
-  <div class="centro">
-    <span class="kick">Tudo em uma câmera só</span>
-    <h2>Menos equipamento. <em>Mais renda.</em></h2>
-  </div>
-  <div class="rec2">
-    <ul class="feat">
-      <li>Jogo inteiro e replays na memória da câmera</li>
-      <li>Vários controles sem fio</li>
-      <li>Áudio do ambiente</li>
-      <li>Painel de patrocinadores</li>
-    </ul>
-    <div class="ganhe">
-      <h3>Ganhe dinheiro com a câmera</h3>
-      <ul>
-        <li>Alugue para eventos e torneios</li>
-        <li>Venda o jogo completo para o time</li>
-        <li>Botão extra por horário</li>
-        <li>Venda espaço para patrocinadores</li>
-      </ul>
-    </div>
-  </div>
-</div></section>
-
-<section class="eco"><div class="w">
-  <div class="txt">
-    <span class="kick">Investimento</span>
-    <h2>Quanto custa <em>a ReplayPro Sports</em></h2>
-    <div class="parcela"><b><small>12x de</small> R$ 390</b><span>no cartão (total R$ 4.680) ou R$ 3.900 à vista no Pix</span></div>
-    <p>Em 2 anos, até <b>R$ 3 mil a menos por câmera</b> do que um sistema com mensalidade.</p>
-  </div>
-  <div class="conta">
-    <div>
-      <div class="n">Com mensalidade, 2 anos <b>R$ 6.980</b></div>
-      <div class="p"><i style="width:17.2%;background:#555"></i><i style="width:7.2%;background:#888"></i><i style="width:75.6%;background:#2a2a2a"></i></div>
-      <div class="d">Instalação, adesão e R$ 220 todo mês. O custo só cresce e, se parar de pagar, fica sem nada.</div>
-    </div>
-    <div class="nos">
-      <div class="n">ReplayPro, 12x de R$ 390 <b>R$ 4.680</b></div>
-      <div class="p"><i style="width:67%;background:var(--red)"></i></div>
-      <div class="d">Ou R$ 3.900 à vista no Pix. A câmera é sua, com 2 anos de nuvem inclusos.</div>
-    </div>
-  </div>
 </div></section>
 
 <section id="clientes" class="brasil"><div class="w cl">
@@ -702,6 +668,83 @@ h1,h2,h3{text-wrap:balance}.centro p,.brasil p,.txt p{text-wrap:pretty}
       <div><img src="img/arenas/91001.jpg" alt="Logo de arena" loading="lazy"></div>
 </div></div>
 </section>
+
+
+
+
+<section id="painel" class="painel"><div class="w">
+  <div class="centro">
+    <span class="kick">O painel da câmera</span>
+    <h2>Controle total <em>pelo celular</em></h2>
+    <p>Ao vivo, gravação do jogo, live no YouTube, patrocinadores e botões.</p>
+  </div>
+  <div class="telas iguais">
+    <figure class="cel"><img src="img/painel_inicio.webp" alt="Painel da câmera: imagem ao vivo, gravação, replays e live" loading="lazy"></figure>
+    <figure class="cel"><img src="img/painel_opcoes_alto.webp" alt="Painel da câmera: opções de internet, logos, YouTube e botões" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section id="renda" class="prova"><div class="w">
+  <div class="centro">
+    <span class="kick">Tudo em uma câmera só</span>
+    <h2>Menos equipamento. <em>Mais renda.</em></h2>
+  </div>
+  <div class="rec2">
+    <ul class="feat">
+      <li><span><b>Modo VAR:</b> deu dúvida, confere o lance no celular</span></li>
+      <li>Vários controles sem fio</li>
+      <li>Áudio do ambiente</li>
+      <li>Logos de patrocinadores no vídeo</li>
+    </ul>
+    <div class="ganhe">
+      <h3>Rentabilize</h3>
+      <ul>
+        <li>Alugue para eventos e torneios</li>
+        <li>Venda o jogo completo para o time</li>
+        <li>Cobre o botão extra por horário</li>
+        <li>Venda espaço para patrocinadores</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="eco"><div class="w">
+  <div class="txt">
+    <span class="kick">Investimento</span>
+    <h2>Quanto custa <em>a ReplayPro Sports</em></h2>
+    <div class="parcela"><b><small>12x de</small> R$ 390</b><span>no cartão (total R$ 4.680) ou R$ 3.900 à vista no Pix</span></div>
+    <p>Em 2 anos, até <b>R$ 3 mil a menos por câmera</b> do que um sistema com mensalidade.</p>
+  </div>
+  <div class="conta">
+    <div class="cab">Custo de 2 anos, por câmera</div>
+    <div>
+      <div class="n"><span>Outros sistemas <small>aluguel com mensalidade</small></span><b>R$ 6.980</b></div>
+      <div class="p"><i style="width:17.2%;background:#555"></i><i style="width:7.2%;background:#888"></i><i style="width:75.6%;background:#2a2a2a"></i></div>
+      <div class="d">Instalação R$ 1.200 + adesão R$ 500 + R$ 220 por mês. Se parar de pagar, fica sem nada.</div>
+    </div>
+    <div class="nos">
+      <div class="n"><span>ReplayPro Sports <small>compra, a câmera é sua</small></span><b>R$ 4.680</b></div>
+      <div class="p"><i style="width:67%;background:var(--red)"></i></div>
+      <div class="d">12x de R$ 390 ou R$ 3.900 à vista no Pix. 2 anos de nuvem inclusos.</div>
+    </div>
+  </div>
+</div></section>
+
+
+<section class="esp"><div class="w">
+  <div class="centro">
+    <span class="kick">Esportes</span>
+    <h2>Aumente a visibilidade <em>e atraia mais clientes</em></h2>
+    <p>Qualquer esporte. Imagens reais de câmeras ReplayPro em clientes.</p>
+  </div>
+  <div class="cartoes">
+    <figure><img src="img/esportes/society.jpg" alt="Futebol society gravado pela ReplayPro" loading="lazy"><figcaption>Futebol society</figcaption></figure>
+    <figure><img src="img/esportes/tenis.jpg" alt="Tênis gravado pela ReplayPro" loading="lazy"><figcaption>Tênis</figcaption></figure>
+    <figure><img src="img/esportes/beach.jpg" alt="Beach tennis gravado pela ReplayPro" loading="lazy"><figcaption>Beach tennis</figcaption></figure>
+    <figure><img src="img/esportes/futevolei.jpg" alt="Futevôlei gravado pela ReplayPro" loading="lazy"><figcaption>Futevôlei</figcaption></figure>
+  </div>
+  <div class="mais"><span>E também</span><i>Vôlei</i><i>Padel</i><i>Futsal</i><i>Basquete</i><i>Badminton</i><i>Tênis de mesa</i></div>
+</div></section>
 
 <section class="tranq"><div class="w">
   <div class="centro">
