@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Confirme seus dados e aceite os termos para comprar a ReplayPro Cam.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ED1C24">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Comprar · ReplayPro Cam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Lato:wght@400;700&display=swap">
+<style>
+:root{--red:#ED1C24;--red2:#c4121a;--ink:#141414;--mut:#5c5f66;--soft:#fdeaea;--line:#e6e6e6;--ok:#1a8a3a}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Lato,system-ui,sans-serif}
+a{color:var(--red)}
+h1,h2{font-family:Montserrat,sans-serif;margin:0;text-wrap:balance}
+.w{max-width:640px;margin:0 auto;padding-inline:20px}
+header{border-bottom:4px solid var(--red)}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px;flex-wrap:wrap}
+header img{height:34px;width:auto}
+header a.volta{font:800 .9rem Montserrat,sans-serif;color:var(--ink);text-decoration:none}
+.topo{padding-block:34px 6px;display:flex;flex-direction:column;gap:8px}
+.kick{font:800 .8rem Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+h1{font-size:clamp(1.8rem,5vw,2.4rem);line-height:1.1;font-weight:900}
+.mut{color:var(--mut)}
+form{display:flex;flex-direction:column;gap:22px;padding-block:18px 40px}
+fieldset{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:12px}
+legend{font:800 1.05rem Montserrat,sans-serif;margin-bottom:8px}
+label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:.95rem;min-width:0}
+input,select{font:inherit;font-weight:400;padding:12px 14px;border:1.5px solid #cfcfcf;border-radius:10px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 3px #ed1c2422}
+.linha{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.linha.cep{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+.linha.cid{grid-template-columns:minmax(0,3fr) minmax(0,1fr)}
+@media(max-width:520px){.linha,.linha.cep{grid-template-columns:1fr}}
+.modelos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.modelos label{flex-direction:row;align-items:flex-start;gap:10px;border:1.5px solid #cfcfcf;border-radius:12px;padding:12px 14px;cursor:pointer;font-weight:400}
+.modelos label b{font-family:Montserrat,sans-serif;font-size:.95rem;display:block}
+.modelos label span{color:var(--mut);font-size:.88rem}
+.modelos input{width:auto;margin-top:4px;accent-color:var(--red)}
+.modelos label:has(input:checked){border-color:var(--red);background:var(--soft)}
+@media(max-width:420px){.modelos{grid-template-columns:1fr}}
+.aceite{background:var(--soft);border-radius:14px;padding:16px 18px;display:flex;flex-direction:row;gap:12px;align-items:flex-start;font-weight:400}
+.aceite input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--red)}
+.aceite b{font-weight:700}
+button{font:800 1.05rem Montserrat,sans-serif;border:0;border-radius:12px;padding:16px 20px;cursor:pointer;background:var(--red);color:#fff;width:100%}
+button:disabled{opacity:.55;cursor:default}
+.erro{color:var(--red2);font-weight:700;margin:0}
+.priv{font-size:.88rem;color:var(--mut);margin:0}
+.feito{display:flex;flex-direction:column;gap:14px;padding-block:30px 50px}
+.cams{background:var(--soft);border-radius:12px;padding:12px 16px;display:flex;flex-direction:column;gap:4px}
+.cams b{font-family:Montserrat,sans-serif}
+.cams span{font:800 1.05rem Montserrat,sans-serif;letter-spacing:.02em;overflow-wrap:anywhere}
+.cod{font:900 1.6rem Montserrat,sans-serif;letter-spacing:.04em;background:var(--soft);border-radius:12px;padding:14px 18px;text-align:center}
+.zap{display:block;text-align:center;text-decoration:none;font:800 1.05rem Montserrat,sans-serif;background:#1a8a3a;color:#fff;border-radius:12px;padding:16px 20px}
+footer{background:#121212;color:#bbb;font-size:.9rem}
+footer .w{padding-block:22px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <a href="index.html"><img src="img/logo.png" alt="ReplayPro"></a>
+  <a class="volta" href="index.html">Voltar ao site</a>
+</div></header>
+
+<main class="w">
+  <div id="parte-form">
+    <div class="topo">
+      <span class="kick">ReplayPro Cam</span>
+      <h1>Confirme sua compra</h1>
+      <p class="mut">Preencha seus dados para a nota fiscal e a garantia e aceite os termos. Depois disso, você recebe o link de pagamento pelo WhatsApp.</p>
+    </div>
+
+    <form id="f" novalidate>
+      <fieldset>
+        <legend>Câmera</legend>
+        <div class="modelos">
+          <label><input type="radio" name="modelo" value="tomada" checked><div><b>Na tomada</b><span>fixa no alto, ligada direto</span></div></label>
+          <label><input type="radio" name="modelo" value="bateria"><div><b>Com bateria</b><span>no tripé, leva para onde quiser</span></div></label>
+        </div>
+        <label id="campo-qtd" style="max-width:180px">Quantidade<input id="quantidade" type="number" min="1" max="50" value="1" inputmode="numeric"></label>
+        <div class="cams" id="cams" hidden><b id="cams-tit">Câmeras desta compra</b><span id="cams-lista"></span></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Seus dados</legend>
+        <label>Nome completo ou razão social<input id="nome" autocomplete="name" maxlength="100" required></label>
+        <div class="linha">
+          <label>CPF ou CNPJ<input id="documento" inputmode="numeric" maxlength="18" required></label>
+          <label>WhatsApp com DDD<input id="telefone" type="tel" autocomplete="tel" inputmode="tel" maxlength="16" required></label>
+        </div>
+        <label>E-mail<input id="email" type="email" autocomplete="email" maxlength="120" required></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Endereço de entrega</legend>
+        <div class="linha cep">
+          <label>CEP<input id="cep" inputmode="numeric" autocomplete="postal-code" maxlength="9" required></label>
+          <label>Rua, número e complemento<input id="endereco" autocomplete="street-address" maxlength="160" required></label>
+        </div>
+        <div class="linha cid">
+          <label>Cidade<input id="cidade" autocomplete="address-level2" maxlength="80" required></label>
+          <label>UF<input id="uf" autocomplete="address-level1" maxlength="2" required style="text-transform:uppercase"></label>
+        </div>
+      </fieldset>
+
+      <label class="aceite"><input type="checkbox" id="aceito"><span>Li e aceito os <a href="termos.html#venda" target="_blank" rel="noopener"><b>Termos de venda</b></a> e o <a href="termos.html#garantia" target="_blank" rel="noopener"><b>Termo de garantia</b></a> da ReplayPro Cam.</span></label>
+
+      <p class="erro" id="erro" hidden></p>
+      <button id="enviar" type="submit">Confirmar e pedir o link de pagamento</button>
+      <p class="priv">Seus dados são usados só para a nota fiscal, a entrega e a garantia. Junto com o aceite ficam guardados a data, a hora e a versão dos termos.</p>
+    </form>
+  </div>
+
+  <div id="parte-feito" class="feito" hidden>
+    <span class="kick">Aceite registrado</span>
+    <h1>Pronto! Falta só o pagamento.</h1>
+    <p>Este é o código da sua compra:</p>
+    <div class="cod" id="codigo"></div>
+    <p class="mut">Toque no botão abaixo para mandar o código no WhatsApp da ReplayPro. Você recebe o link de pagamento em seguida.</p>
+    <a class="zap" id="zap" href="#" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+    <p class="mut">Se o WhatsApp não abrir, mande o código para <b>(35) 99112-9315</b>.</p>
+  </div>
+</main>
+
+<footer><div class="w"><span>ReplayPro Cam · contato@replaypro.com.br</span><a href="termos.html">Termos de venda e garantia</a></div></footer>
+
+<script>
+const API = 'https://replaypro.replaypro.workers.dev/aceite';
+const ZAP = '553591129315';
+const $ = id => document.getElementById(id);
+const dig = s => s.replace(/\D/g, '');
+
+// Link do vendedor: comprar.html?cam=k7qm,ab12&modelo=bateria — liga o aceite às câmeras (final do Wi-Fi ReplayPro-xxxx)
+const q = new URLSearchParams(location.search);
+const CAMS = [...new Set((q.get('cam') || '').toLowerCase().split(/[\s,;]+/).map(x => x.replace(/^replaypro-/, '')).filter(Boolean))];
+const camsOk = CAMS.length > 0 && CAMS.every(x => /^[a-z0-9]{4}$/.test(x));
+if (q.get('modelo') === 'bateria' || q.get('modelo') === 'tomada') document.querySelector(`input[name=modelo][value=${q.get('modelo')}]`).checked = true;
+if (camsOk) {
+  $('campo-qtd').hidden = true; $('cams').hidden = false;
+  $('cams-tit').textContent = CAMS.length === 1 ? 'Câmera desta compra' : `Câmeras desta compra (${CAMS.length})`;
+  $('cams-lista').textContent = CAMS.map(x => 'ReplayPro-' + x).join(', ');
+} else if (q.get('cam') !== null) {
+  $('erro').textContent = 'Este link tem um código de câmera errado. Peça um link novo à ReplayPro.'; $('erro').hidden = false;
+  $('enviar').disabled = true;
+}
+
+// Máscaras simples enquanto digita
+$('documento').addEventListener('input', e => {
+  const d = dig(e.target.value).slice(0, 14);
+  e.target.value = d.length <= 11
+    ? d.replace(/(\d{3})(\d)/, '$1.$2').replace(/(\d{3})(\d)/, '$1.$2').replace(/(\d{3})(\d{1,2})$/, '$1-$2')
+    : d.replace(/^(\d{2})(\d)/, '$1.$2').replace(/^(\d{2})\.(\d{3})(\d)/, '$1.$2.$3').replace(/\.(\d{3})(\d)/, '.$1/$2').replace(/(\d{4})(\d)/, '$1-$2');
+});
+$('telefone').addEventListener('input', e => {
+  const d = dig(e.target.value).slice(0, 11);
+  e.target.value = d.length > 10 ? d.replace(/^(\d{2})(\d{5})(\d{0,4}).*/, '($1) $2-$3') : d.replace(/^(\d{2})(\d{0,4})(\d{0,4}).*/, '($1) $2-$3').replace(/-$/, '');
+});
+$('cep').addEventListener('input', e => {
+  const d = dig(e.target.value).slice(0, 8);
+  e.target.value = d.length > 5 ? d.slice(0, 5) + '-' + d.slice(5) : d;
+  if (d.length === 8) buscarCep(d);
+});
+// Preenche rua, cidade e UF pelo CEP (ViaCEP); se falhar, o cliente digita
+async function buscarCep(d) {
+  try {
+    const r = await fetch('https://viacep.com.br/ws/' + d + '/json/');
+    const j = await r.json();
+    if (j.erro) return;
+    if (!$('endereco').value && j.logradouro) $('endereco').value = j.logradouro + ', ' + (j.bairro ? ' – ' + j.bairro : '');
+    if (j.localidade) $('cidade').value = j.localidade;
+    if (j.uf) $('uf').value = j.uf;
+    if (j.logradouro) { const el = $('endereco'); el.focus(); el.setSelectionRange(j.logradouro.length + 2, j.logradouro.length + 2); }
+  } catch (e) { }
+}
+
+$('f').addEventListener('submit', async e => {
+  e.preventDefault();
+  const erro = $('erro'); erro.hidden = true;
+  if (!$('aceito').checked) { erro.textContent = 'Marque que leu e aceita os termos.'; erro.hidden = false; return; }
+  const dados = {
+    modelo: document.querySelector('input[name=modelo]:checked').value,
+    quantidade: camsOk ? CAMS.length : (parseInt($('quantidade').value, 10) || 1),
+    ...(camsOk ? { cameras: CAMS } : {}),
+    nome: $('nome').value, documento: $('documento').value, telefone: $('telefone').value, email: $('email').value,
+    cep: $('cep').value, endereco: $('endereco').value, cidade: $('cidade').value, uf: $('uf').value,
+    aceito: true,
+  };
+  const b = $('enviar'); b.disabled = true; b.textContent = 'Enviando...';
+  try {
+    const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(dados) });
+    const j = await r.json();
+    if (!r.ok || !j.ok) throw new Error(j.erro || 'Não foi possível registrar. Tente de novo.');
+    $('codigo').textContent = j.codigo;
+    const modelo = dados.modelo === 'bateria' ? 'com bateria' : 'na tomada';
+    const cams = camsOk ? `\nCâmeras: ${CAMS.map(x => 'ReplayPro-' + x).join(', ')}` : '';
+    const msg = `Olá! Aceitei os termos e quero comprar a ReplayPro Cam.\nCódigo: ${j.codigo}\nNome: ${dados.nome.trim()}\nCâmera: ${dados.quantidade}x ${modelo}${cams}\nPode mandar o link de pagamento?`;
+    $('zap').href = 'https://wa.me/' + ZAP + '?text=' + encodeURIComponent(msg);
+    $('parte-form').hidden = true; $('parte-feito').hidden = false; window.scrollTo(0, 0);
+  } catch (err) {
+    erro.textContent = err.message === 'Failed to fetch' ? 'Sem conexão. Confira a internet e tente de novo.' : err.message;
+    erro.hidden = false;
+  } finally { b.disabled = false; b.textContent = 'Confirmar e pedir o link de pagamento'; }
+});
+</script>
+</body>
+</html>
